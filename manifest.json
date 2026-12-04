@@ -1,0 +1,28 @@
+{
+  "id": "/istabraq/",
+  "name": "إستبرق",
+  "short_name": "إستبرق",
+  "description": "هدية خاصة لإستبرق",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/istabraq/",
+  "scope": "/istabraq/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/istabraq/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/istabraq/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
